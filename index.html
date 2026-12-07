@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="clock-card">
+            <div class="time-display">
+                <span class="time-main" id="timeMain">00:00:00</span>
+                <span class="time-suffix" id="timeSuffix" aria-hidden="true"></span>
+            </div>
+            <div class="date-display" id="dateDisplay">Loading...</div>
+            <div class="timezone-display" id="timezoneDisplay">Loading...</div>
+            <div class="divider"></div>
+            <div class="features">
+                <div class="feature">
+                    <span class="feature-icon">🌅</span>
+                    <span class="feature-label" id="sunrise">--:--</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🌇</span>
+                    <span class="feature-label" id="sunset">--:--</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🌙</span>
+                    <span class="feature-label" id="moonPhase">--</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button class="btn" id="formatToggle" aria-label="Toggle 12/24 hour format">
+                    <span id="formatLabel">24H</span>
+                </button>
+                <button class="btn" id="themeToggle" aria-label="Toggle theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="particles" id="particles"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
